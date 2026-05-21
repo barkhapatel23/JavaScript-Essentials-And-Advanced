@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html>
+    <head>
+    </head>
+    <body>
+        <div></div>
+        <script>
+            window.onload= function(){
+                alert("Welcome to Javascript")
+            }
+
+            let myString = "Hello JavaScript";
+            let myNumber = 25;
+            let myBoolean = true;
+            let myNull = null;
+            let myUndefined;
+
+            console.log("Value:", myString, "| Type:", typeof myString);
+            console.log("Value:", myNumber, "| Type:", typeof myNumber);
+            console.log("Value:", myBoolean, "| Type:", typeof myBoolean);
+            console.log("Value:", myNull, "| Type:", typeof myNull);
+            console.log("Value:", myUndefined, "| Type:", typeof myUndefined);
+
+            // Declare two numbers
+            let a = 20;
+            let b = 4;
+
+            // Arithmetic Operations
+            console.log("Addition:", a + b);
+            console.log("Subtraction:", a - b);
+            console.log("Multiplication:", a * b);
+            console.log("Division:", a / b);
+
+            // Comparison Operations
+            console.log("Are both numbers equal?", a == b);
+            console.log("Is a greater than b?", a > b);
+
+            // Logical Operations
+            console.log("Is a > 10 AND b < 5 ?", (a > 10 && b < 5));
+
+
+            // Declare a number
+            let number = -5;
+
+            // Check the number using if-else
+            if (number > 0) {
+                console.log("The number is Positive");
+            } else if (number < 0) {
+                console.log("The number is Negative");
+            } else {
+                console.log("The number is Zero");
+            }
+
+
+            // User input
+            let day = 3;
+
+            // Display day using switch
+            switch(day) {
+                case 1:
+                    console.log("Monday");
+                    break;
+
+                case 2:
+                    console.log("Tuesday");
+                    break;
+
+                case 3:
+                    console.log("Wednesday");
+                    break;
+
+                case 4:
+                    console.log("Thursday");
+                    break;
+
+                case 5:
+                    console.log("Friday");
+                    break;
+
+                case 6:
+                    console.log("Saturday");
+                    break;
+
+                case 7:
+                    console.log("Sunday");
+                    break;
+
+                default:
+                    console.log("Invalid Input");
+            }
+
+            for (let i = 1; i <= 10; i++) {
+                console.log(i);
+            }
+
+            let i = 1;
+            let sum = 0;
+
+            while (i <= 20) {
+                if (i % 2 == 0) {
+                    sum = sum + i;
+                }
+                i++;
+            }
+
+            console.log("Sum of even numbers:", sum);
+
+
+            let number1;
+
+            do {
+                number1 = prompt("Enter a number greater than 10:");
+            } while (number1 <= 10);
+
+            console.log("You entered:", number1);
+
+
+            // Function definition
+            function greetUser(name) {
+                console.log("Hello, " + name + "!");
+            }
+
+            // Function call
+            greetUser("John");
+
+            // Function definition
+            function greetUser(name) {
+                return "Hello, " + name + "!";
+            }
+
+            // Display result
+            console.log(greetUser("John"));
+
+
+            // Declare an array of fruits
+            let fruits = ["apple", "banana", "cherry"];
+
+            // Add a fruit to the end
+            fruits.push("orange");
+
+            // Remove the first fruit
+            fruits.shift();
+
+            // Log the modified array
+            console.log(fruits);
+
+            // Declare an array of numbers
+            let numbers = [10, 20, 30, 40, 50];
+
+            // Variable to store sum
+            let sum2 = 0;
+
+            // Loop through array elements
+            for (let i = 0; i < numbers.length; i++) {
+                sum2 += numbers[i];
+            }
+
+            // Display the sum
+            console.log("Sum of array elements:", sum2);
+
+            // Create a car object
+            let car = {
+                brand: "Toyota",
+                model: "Corolla",
+                year: 2020
+            };
+
+            // Access and print brand and model
+            console.log("Brand:", car.brand);
+            console.log("Model:", car.model);
+
+            // Update the year property
+            car.year = 2024;
+
+            // Add a new property color
+            car.color = "Black";
+
+            // Print updated object
+            console.log(car);
+
+            // Declare numbers
+            let num2 = 10;
+            let divisor = 0;
+
+            try {
+                // Check if divisor is zero
+                if (divisor === 0) {
+                    throw new Error("Cannot divide by zero!");
+                }
+
+                // Division operation
+                let result = num2 / divisor;
+
+                console.log("Result:", result);
+
+            } catch (error) {
+                // Handle the error
+                console.log("Error:", error.message);
+            }
+        </script>
+    </body>
+</html>
